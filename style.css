@@ -1,0 +1,358 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 65%;
+    width: 19%;
+    top: 20%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 6%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 63%;
+    left: 13%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 12px;
+    left: 15%;
+    top: 76%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 12px;
+    left: 13%;
+    top: 80%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 12px;
+    left: 37%;
+    top: 85%;
+    color: grey;
+    font-weight: 450;
+}
+@media(max-width:320px){
+    #parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 65%;
+    width: 75%;
+    top: 20%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 8.5%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 63%;
+    left: 13%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 12px;
+    left: 15%;
+    top: 79%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 12px;
+    left: 13%;
+    top: 83%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 12px;
+    left: 37%;
+    top: 87.5%;
+    color: grey;
+    font-weight: 450;
+}
+}
+@media(min-width:321px) and (max-width:375px){
+    #parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 65%;
+    width: 75%;
+    top: 20%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 8.5%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 63%;
+    left: 13%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 12px;
+    left: 15%;
+    top: 79%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 12px;
+    left: 13%;
+    top: 83%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 12px;
+    left: 37%;
+    top: 87.5%;
+    color: grey;
+    font-weight: 450;
+}
+}
+@media(min-width:376px) and (max-width:425px){
+    #parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 65%;
+    width: 65%;
+    top: 20%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 8.5%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 63%;
+    left: 13%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 12px;
+    left: 15%;
+    top: 79%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 12px;
+    left: 13%;
+    top: 83%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 12px;
+    left: 37%;
+    top: 87.5%;
+    color: grey;
+    font-weight: 450;
+}
+}
+@media(min-width:426px) and (max-width:768px){
+    #parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 65%;
+    width: 55%;
+    top: 20%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 8%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 63%;
+    left: 10%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 12px;
+    left: 10%;
+    top: 79%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 12px;
+    left: 10%;
+    top: 83%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 12px;
+    left: 34%;
+    top: 87.5%;
+    color: grey;
+    font-weight: 450;
+}
+}
+@media(min-width:769px) and (max-width:1024px){
+    #parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: aliceblue;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#cont{
+    position: absolute;
+    height: 70%;
+    width: 35%;
+    top: 15%;
+    border-radius: 10px 10px 15px 15px;
+    justify-self: center;
+    background-color: white;
+}
+#cont2 img{
+    position: absolute;
+    height: 55%;
+    top: 3%;
+    left: 4%;
+    border-radius: 10px;
+}
+#imp{
+    position: absolute;
+    top: 62%;
+    left: 13%;
+    font-weight: bolder;
+    font-size: 16px;
+}
+#scan{
+    position: absolute;
+    font-size: 13px;
+    left: 10%;
+    top: 76%;
+    color: grey;
+    font-weight: 450;
+}
+#men{
+    position: absolute;
+    font-size: 13px;
+    left: 8%;
+    top: 80%;
+    color: grey;
+    font-weight: 450;
+}
+#the{
+    position: absolute;
+    font-size: 13px;
+    left: 32%;
+    top: 84%;
+    color: grey;
+    font-weight: 450;
+}
+}
